@@ -1,0 +1,4 @@
+[install]
+saveTextLockfile = true
+# 24h supply-chain guard: avoid installing very recently published package versions.
+minimumReleaseAge = 86400

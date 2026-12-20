@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1797658264849,
+      "tag": "0000_create_context_war_tables",
+      "breakpoints": true
+    }
+  ]
+}
